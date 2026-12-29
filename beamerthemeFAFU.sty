@@ -1,0 +1,12 @@
+\ProvidesPackage{beamerthemeFAFU}
+\RequirePackage{xkeyval}
+\RequirePackage[color=CAU]{CAU}
+\colorlet{AnnualForest}{use_color}
+\colorlet{AnnualMuted}{black!65}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{}
+\setbeamerfont{frametitle}{size=\large,series=\bfseries}
+
+\newcommand{\dualmark}[1]{\includegraphics[height=#1]{fafu-seal.png}\hspace{.45em}\includegraphics[height=#1]{lab-seal.png}}
+\addtobeamertemplate{frametitle}{}{\vspace*{-0.71cm}\hfill\colorbox{white}{\dualmark{.49cm}}\par\vspace{.10cm}}
+\newcommand{\FAFUtitle}{\begin{frame}\titlepage\centering\dualmark{1.53cm}\end{frame}}
